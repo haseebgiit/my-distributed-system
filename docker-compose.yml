@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  master:
+    image: alpine
+    command: sleep infinity
+  worker1:
+    image: alpine
+    command: sleep infinity
+  worker2:
+    image: alpine
+    command: sleep infinity
